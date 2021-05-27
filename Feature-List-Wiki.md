@@ -18,7 +18,7 @@
 
 5. Reviews
 * Logged in users can post reviews about any TV show.
-* They can also like TV shows under their profile and publicly. 
+* They can also rate TV shows. 
 
 6. Watch Status ("Watched")
 * Logged in users can mark a TV show as watched under their profile. 
