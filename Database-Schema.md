@@ -57,7 +57,7 @@
 * `userId` references `users` table
 * `tvShowId` references `tvShows` table
 
-** `comments`
+## `comments`
 
 | column | data type | details |
 | --- | --- | --- |
