@@ -36,6 +36,9 @@ This page displays shows for logged-in users. Logged-in users can search or filt
 
 This page displays all of the details for a particular show. Logged-in users can submit reviews for shows from this page. (As a bonus feature, logged-in users can comment on reviews for the shows on this page). 
 
+* GET /shows/:id
+* POST /shows/:id
+
 ## /user/:id
 
 This page displays an individual user's profile page. The profile includes their bio, a profile picture, and the user's watch lists or "collections." Users are able to edit their profiles from this page.
