@@ -34,7 +34,7 @@
 * Discussion of both challenges faced and the way the team solved them.
 * Code snippets to highlight the best code.
 
-8. Possible Bonus Features
+8. Bonus Features
 * Dark mode
 * Users can create custom collections.
 * Possible nested comments on other users' reviews.
