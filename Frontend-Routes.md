@@ -27,10 +27,14 @@ This page displays shows, as well as a navigation bar with login/logout and sign
 
 ## /shows
 
-This page displays shows for logged-in users. Logged-in users can submit reviews for shows from this page. (As a bonus feature, logged-in users can comment on reviews for the shows on this page).
+This page displays shows for logged-in users. Logged-in users can search or filter across the shows database.
 
 * GET /shows
 * POST /shows
+
+## /shows/:id
+
+This page displays all of the details for a particular show. Logged-in users can submit reviews for shows from this page. (As a bonus feature, logged-in users can comment on reviews for the shows on this page). 
 
 ## /user/:id
 
