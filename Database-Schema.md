@@ -31,19 +31,26 @@
 * `userId` references `users` table
 * `tvShowId` references `tvShows` table
 
-Watched
-id SERIAL PRIMARY KEY
-userId FK (many to many)
-tvshowId FK (many to many)
+## `wantToWatch`
 
-WantToWatch
-id SERIAL PRIMARY KEY
-userId FK (many to many)
-tvshowId FK (many to many)
+| column | data type | details |
+| --- | --- | --- |
+| id | integer | not null, primary key |
+| userId | integer | not null |
+| tvShowId | integer | not null |
 
-Review
-id SERIAL PRIMARY KEY
-userId INT FK (review belongs to user)
-content TEXT
-number_rating INT
-tvShowId INT FK (review belongs to show)
+* `userId` references `users` table
+* `tvShowId` references `tvShows` table
+
+## `review`
+
+| column | data type | details |
+| --- | --- | --- |
+| id | integer | not null, primary key |
+| content | string | not null |
+| numberRating | integer | not null |
+| userId | integer | not null |
+| tvShowId | integer | not null |
+
+* `userId` references `users` table
+* `tvShowId` references `tvShows` table
