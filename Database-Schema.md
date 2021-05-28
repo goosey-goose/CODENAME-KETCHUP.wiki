@@ -6,18 +6,30 @@
 | user | string | not null, unique |
 | email   | string | not null, unique |
 | hashedPassword | binary | not null |
-| bio   | text | not null |
+| bio   | string | not null |
 | **profilePicLink | string | not null |
 
-## `tv_shows`
+## `tvShows`
+
 | column | data type | details |
 | --- | --- | --- |
 | id | integer | not null, primary key |
 | title | string | not null |
-| description | text | not null |
+| description | string | not null |
 | rating | integer | not null |
 
-** We will add more columns depending on API
+* More columns will be added depending on API
+
+## `watched`
+
+| column | data type | details |
+| --- | --- | --- |
+| id | integer | not null, primary key |
+| userId | integer | not null |
+| tvShowId | integer | not null |
+
+* `userId` references `users` table
+* `tvShowId` references `tvShows` table
 
 Watched
 id SERIAL PRIMARY KEY
