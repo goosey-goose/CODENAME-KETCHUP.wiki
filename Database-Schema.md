@@ -1,3 +1,12 @@
+| column | data type | details |
+| ---| --- | --- |
+| id | integer | not null, primary key |
+| user | string | not null |
+| email   | string | not null |
+| hashedPassword | binary | not null |
+| bio   | string | not null |
+| **profilePicLink | string | not null |
+
 Users
 id SERIAL PRIMARY KEY
 user VARCHAR UNIQUE
