@@ -10,6 +10,8 @@
 | hashedPassword | string (binary) | not null |
 | bio   | string | not null |
 | **profilePicLink | string | not null |
+| createdAt | datetime | not null |
+| updatedAt | datetime | not null |
 
 ## `tvShows`
 
@@ -19,6 +21,8 @@
 | title | string | not null |
 | description | string | not null |
 | rating | integer | not null |
+| createdAt | datetime | not null |
+| updatedAt | datetime | not null |
 
 * More columns will be added depending on API
 
@@ -29,6 +33,8 @@
 | id | integer | not null, primary key |
 | userId | integer | not null |
 | tvShowId | integer | not null |
+| createdAt | datetime | not null |
+| updatedAt | datetime | not null |
 
 * `userId` references `users` table
 * `tvShowId` references `tvShows` table
@@ -40,6 +46,8 @@
 | id | integer | not null, primary key |
 | userId | integer | not null |
 | tvShowId | integer | not null |
+| createdAt | datetime | not null |
+| updatedAt | datetime | not null |
 
 * `userId` references `users` table
 * `tvShowId` references `tvShows` table
@@ -53,6 +61,8 @@
 | numberRating | integer | not null |
 | userId | integer | not null |
 | tvShowId | integer | not null |
+| createdAt | datetime | not null |
+| updatedAt | datetime | not null |
 
 * `userId` references `users` table
 * `tvShowId` references `tvShows` table
@@ -65,6 +75,8 @@
 | content | string | not null |
 | userId | integer | not null |
 | reviewId | integer | not null |
+| createdAt | datetime | not null |
+| updatedAt | datetime | not null |
 
 * `userId` references `users` table
 * `reviewId` references `reviews` table
@@ -75,6 +87,8 @@
 | id | integer | not null, primary key |
 | userId | integer | not null |
 | commentId | integer | not null |
+| createdAt | datetime | not null |
+| updatedAt | datetime | not null |
 
 * `userId` references `users` table
 * `commentId` references `comments` table
