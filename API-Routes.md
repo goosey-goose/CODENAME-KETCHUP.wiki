@@ -16,7 +16,7 @@ A logged in user may submit comments to reviews for TV shows and have the abilit
 * PUT or PATCH /comments/:id(\\d+)
 * DELETE /comments/:id(\\d+)
 
-## Likes
+## Likes (Bonus)
 
 A logged in user can like a review (or comment) with visible confirmation without causing a refresh or redirect.
 
