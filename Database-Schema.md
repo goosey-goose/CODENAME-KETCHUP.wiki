@@ -11,7 +11,7 @@
 | bio   | string | not null |
 | **profilePicLink | string | not null |
 
-## `tvShows`
+## `tv_shows`
 
 | column | data type | details |
 | --- | --- | --- |
@@ -33,7 +33,7 @@
 * `userId` references `users` table
 * `tvShowId` references `tvShows` table
 
-## `wantToWatch`
+## `want_to_watch`
 
 | column | data type | details |
 | --- | --- | --- |
