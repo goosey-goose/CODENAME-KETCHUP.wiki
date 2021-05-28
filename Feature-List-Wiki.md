@@ -37,5 +37,5 @@
 8. Possible Bonus Features
 * Dark mode
 * Users can create custom collections.
-* Logged in users can select a TV show to add to their personal collections; users can add to their Want to Watch or Have Watched personal collections.
 * Possible nested comments on other users' reviews.
+* Likes
