@@ -3,19 +3,11 @@
 | column | data type | details |
 | ---| --- | --- |
 | id | integer | not null, primary key |
-| user | string | not null |
-| email   | string | not null |
+| user | string | not null, unique |
+| email   | string | not null, unique |
 | hashedPassword | binary | not null |
-| bio   | string | not null |
+| bio   | text | not null |
 | **profilePicLink | string | not null |
-
-Users
-id SERIAL PRIMARY KEY
-user VARCHAR UNIQUE
-email VARCHAR UNIQUE
-hashedPassword STRING.BINARY
-bio TEXT
-profilePicLink(?)
 
 TV Shows
 id SERIAL PRIMARY KEY
