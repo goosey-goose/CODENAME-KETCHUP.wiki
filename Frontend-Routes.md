@@ -4,7 +4,7 @@
 
 ### Login page
 
-This page displays a log in form
+This page displays a login form.
 
 * GET /login
 * POST /login
@@ -13,7 +13,7 @@ This page displays a log in form
 
 ### Sign-up page
 
-This page displays a signup form.
+This page displays a sign-up form.
 
 * GET /signup
 * POST /signup
