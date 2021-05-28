@@ -1,3 +1,5 @@
+# Database Schema
+
 ## `users`
 
 | column | data type | details |
