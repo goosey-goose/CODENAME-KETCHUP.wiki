@@ -68,3 +68,13 @@
 
 * `userId` references `users` table
 * `reviewId` references `reviews` table
+
+## `likes`
+| column | data type | details |
+| --- | --- | --- |
+| id | integer | not null, primary key |
+| userId | integer | not null |
+| commentId | integer | not null |
+
+* `userId` references `users` table
+* `commentId` references `comments` table
