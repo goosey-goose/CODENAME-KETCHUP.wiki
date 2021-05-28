@@ -1,4 +1,4 @@
-This web app uses the following API routes to dynamically update pages to create a single-page-app-like feel for the user for specific features.
+This web app uses the following API routes to dynamically update pages to create a single-page-app feel for the user for specific features.
 
 ## Reviews
 
