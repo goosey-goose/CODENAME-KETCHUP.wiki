@@ -19,18 +19,24 @@ This page displays a signup form.
 * POST /signup
 
 ## /
+
 This page displays shows, as well as a navigation bar with login/logout and sign-up buttons. Logged-in users can review the shows on this page. (As a bonus feature, logged-in users can comment on reviews for the shows on this page).
 
 * GET /
 * POST /shows
 
 ## /shows
+
 This page displays shows for logged-in users. Logged-in users can submit reviews for shows from this page. (As a bonus feature, logged-in users can comment on reviews for the shows on this page).
 
 * GET /shows
 * POST /shows
 
-## / user/:id
+## /user/:id
 
-This page displays an individual user's profile page. The profile includes their bio, a profile picture, and the user's watch lists or "collections."
+This page displays an individual user's profile page. The profile includes their bio, a profile picture, and the user's watch lists or "collections." Users are able to edit their profiles from this page.
+
+* PUT or PATCH /user/:id
+* DELETE /user/:id
+
 
