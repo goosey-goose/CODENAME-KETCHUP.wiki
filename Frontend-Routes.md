@@ -20,7 +20,7 @@ This page displays a signup form.
 
 ## /
 
-This page displays shows, as well as a navigation bar with login/logout and sign-up buttons. Logged-in users can review the shows on this page. (As a bonus feature, logged-in users can comment on reviews for the shows on this page).
+This page displays shows, as well as a navigation bar with login/logout and sign-up buttons. Users who are not logged in are prompted to log in when attempting to interact with the shows. Logged-in users can review the shows on this page. (As a bonus feature, logged-in users can comment on reviews for the shows on this page).
 
 * GET /
 * POST /shows
