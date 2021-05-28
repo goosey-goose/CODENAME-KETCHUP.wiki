@@ -38,4 +38,4 @@
 * Dark mode
 * Users can create custom collections.
 * Possible nested comments on other users' reviews.
-* Likes
+* Likes: users can like comments or reviews
