@@ -44,7 +44,7 @@
 * `userId` references `users` table
 * `tvShowId` references `tvShows` table
 
-## `review`
+## `reviews`
 
 | column | data type | details |
 | --- | --- | --- |
@@ -56,3 +56,15 @@
 
 * `userId` references `users` table
 * `tvShowId` references `tvShows` table
+
+** `comments`
+
+| column | data type | details |
+| --- | --- | --- |
+| id | integer | not null, primary key |
+| content | string | not null |
+| userId | integer | not null |
+| reviewId | integer | not null |
+
+* `userId` references `users` table
+* `reviewId` references `reviews` table
