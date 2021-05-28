@@ -7,7 +7,7 @@
 | id | integer | not null, primary key |
 | user | string | not null, unique |
 | email   | string | not null, unique |
-| hashedPassword | binary | not null |
+| hashedPassword | string (binary) | not null |
 | bio   | string | not null |
 | **profilePicLink | string | not null |
 
