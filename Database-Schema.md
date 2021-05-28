@@ -9,13 +9,15 @@
 | bio   | text | not null |
 | **profilePicLink | string | not null |
 
-TV Shows
-id SERIAL PRIMARY KEY
-(depends on public api)
-title
-description
-rating
-...
+## `tv_shows`
+| column | data type | details |
+| --- | --- | --- |
+| id | integer | not null, primary key |
+| title | string | not null |
+| description | text | not null |
+| rating | integer | not null |
+
+** We will add more columns depending on API
 
 Watched
 id SERIAL PRIMARY KEY
