@@ -1,20 +1,20 @@
 1. New account creation, log in, log out, and guest/demo login
 
    * Users can sign up, log in, and log out.
-* Users can use a demo log in to try the site.
-* Users can't use certain features without logging in (like adding a tv show to their bookshelf/collection (CRUD)).
-* Logged in users are directed to their profile page which displays their collection.
-* Logged out users are directed to the homepage.
+   * Users can use a demo log in to try the site.
+   * Users can't use certain features without logging in (like adding a tv show to their bookshelf/collection (CRUD)).
+   * Logged in users are directed to their profile page which displays their collection.
+   * Logged out users are directed to the homepage.
 
 2. Hosting on Heroku
 
 3. TV Shows
 
-* TV shows database table will be seeded in the database.
-* Logged in users can view the list of TV shows in the database table.
+   * TV shows database table will be seeded in the database.
+   * Logged in users can view the list of TV shows in the database table.
 
 4. Personal Collections List
-* Logged in users can select a TV show to add to their personal collection from the TV shows database table.
+   * Logged in users can select a TV show to add to their personal collection from the TV shows database table.
 
 5. Reviews
 * Logged in users can post reviews about any TV show.
