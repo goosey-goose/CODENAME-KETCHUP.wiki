@@ -1,7 +1,6 @@
 #Welcome to the Ketchup Project wikipage!
 
 ## Navigation Links
-***
 [Home](https://github.com/goosey-goose/CODENAME-KETCHUP/wiki)
 
 1. [API Routes](https://github.com/goosey-goose/CODENAME-KETCHUP/wiki/API-Routes)
