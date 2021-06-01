@@ -1,6 +1,6 @@
-Welcome to the CODENAME-KETCHUP wiki!
+#Welcome to the Ketchup Project wikipage!
 
-# Navigation Links
+## Navigation Links
 
 ***
 
