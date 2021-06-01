@@ -1,3 +1,5 @@
+![schema_map](https://imgur.com/a/qyzXkP6)
+
 # Database Schema
 
 ## `users`
