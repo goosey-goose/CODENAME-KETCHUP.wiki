@@ -1,4 +1,4 @@
-![schema_map](https://i.ibb.co/jDp68GS/schema-map.png)
+![schema_map](<img src="https://i.ibb.co/zN86vMC/schema-map.png>)
 
 # Database Schema
 
