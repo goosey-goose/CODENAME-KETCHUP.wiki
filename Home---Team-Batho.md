@@ -1,4 +1,4 @@
-# Welcome to the Ketchup 🍅 Project  Wiki!
+# Welcome to the Ketchup 🍅 Project Wiki!
 
 ## Navigation Links
 [Home](https://github.com/goosey-goose/CODENAME-KETCHUP/wiki)
