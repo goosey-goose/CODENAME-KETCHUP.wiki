@@ -1,6 +1,4 @@
-![Database Schema with dbdiagram.io](https://ibb.co/NnrN5kH)
-
-# Database Schema
+![Database Diagram with dbdiagram.io](https://i.ibb.co/FqXY2fj/Flashcard-App.png)
 
 ## `users`
 
