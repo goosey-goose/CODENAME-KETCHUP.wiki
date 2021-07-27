@@ -1,4 +1,4 @@
-![schema_map](https://i.ibb.co/zN86vMC/schema-map.png)
+![Database Schema with dbdiagram.io](https://ibb.co/NnrN5kH)
 
 # Database Schema
 
